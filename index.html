@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pierre Eclair — Премиальная кофейня в Краснодаре</title>
+    <meta
+      name="description"
+      content="Pierre Eclair — изысканная кофейня с утонченной атмосферой в центре Краснодара. Авторский кофе, французские десерты." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="nav">
+      <div class="nav-container">
+        <div class="nav-logo">Pierre Eclair</div>
+        <div class="nav-links">
+          <a href="#about">О нас</a>
+          <a href="#menu">Меню</a>
+          <a href="#contact">Контакты</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">Pierre Eclair</h1>
+        <p class="hero-subtitle">Утонченная атмосфера в центре Краснодара</p>
+        <a href="#contact" class="btn-hero">Посетить нас</a>
+      </div>
+    </section>
+
+    <!-- Photo Carousel -->
+    <section class="carousel-section">
+      <div class="carousel-container">
+        <div class="carousel-track" id="photoCarousel">
+          <div class="carousel-slide">
+            <img src="assets/entrance.webp" alt="Интерьер Pierre Eclair" />
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/cakes.webp" alt="Десерты" />
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/eclair.webp" alt="Эклеры" />
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/eclair2.webp" alt="Авторские десерты" />
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/eclairs.webp" alt="Выпечка" />
+          </div>
+          <div class="carousel-slide">
+            <img src="assets/photo.webp" alt="Напитки" />
+          </div>
+        </div>
+        <button class="carousel-btn carousel-prev" id="prevBtn">‹</button>
+        <button class="carousel-btn carousel-next" id="nextBtn">›</button>
+        <div class="carousel-indicators" id="indicators"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container-narrow">
+        <h2 class="section-title">Наше пространство</h2>
+        <div class="about-content">
+          <p class="about-lead">
+            Pierre Eclair — это место, где утонченная атмосфера встречается с
+            безупречным вкусом. Мы создали пространство для тех, кто ценит качество
+            и внимание к деталям.
+          </p>
+          <div class="about-grid">
+            <div class="about-feature">
+              <div class="feature-number">01</div>
+              <h3>Авторский кофе</h3>
+              <p>Работаем с отборными зернами и создаем напитки по авторским рецептам</p>
+            </div>
+            <div class="about-feature">
+              <div class="feature-number">02</div>
+              <h3>Французские десерты</h3>
+              <p>Свежая выпечка и эклеры, приготовленные по классическим технологиям</p>
+            </div>
+            <div class="about-feature">
+              <div class="feature-number">03</div>
+              <h3>Доступная среда</h3>
+              <p>Комфортное пространство для всех гостей, включая маломобильных посетителей</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+      <div class="container-narrow">
+        <h2 class="section-title">Меню</h2>
+        <div class="menu-grid">
+          <div class="menu-category">
+            <h3 class="menu-category-title">Кофе</h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Капучино</span>
+                  <span class="item-desc">Классический напиток с плотной пенкой</span>
+                </div>
+                <span class="item-price">250₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Эспрессо</span>
+                  <span class="item-desc">Насыщенный вкус отборной арабики</span>
+                </div>
+                <span class="item-price">150₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Раф</span>
+                  <span class="item-desc">Нежный сливочный напиток</span>
+                </div>
+                <span class="item-price">280₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Эспрессо-тоник</span>
+                  <span class="item-desc">Освежающий кофейный коктейль</span>
+                </div>
+                <span class="item-price">300₽</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-category">
+            <h3 class="menu-category-title">Десерты</h3>
+            <div class="menu-items">
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Эклер классический</span>
+                  <span class="item-desc">Заварное тесто с кремом патисьер</span>
+                </div>
+                <span class="item-price">200₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Круассан</span>
+                  <span class="item-desc">С курицей или рыбой</span>
+                </div>
+                <span class="item-price">250₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Лимонный тарт</span>
+                  <span class="item-desc">Песочная основа с лимонным курдом</span>
+                </div>
+                <span class="item-price">280₽</span>
+              </div>
+              <div class="menu-item">
+                <div class="menu-item-info">
+                  <span class="item-name">Чиабатта</span>
+                  <span class="item-desc">Свежий хлеб с авторской начинкой</span>
+                </div>
+                <span class="item-price">300₽</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Carousel -->
+    <section class="reviews-section">
+      <div class="container-wide">
+        <h2 class="section-title">Отзывы</h2>
+        <div class="reviews-carousel">
+          <div class="reviews-track">
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Круассан с рыбой — это вкусовой оргазм! Очень советую заведение."</p>
+              <p class="review-author">Ronald M.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Самый вкусный капучино с ореховым сиропом."</p>
+              <p class="review-author">Е' К'</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Очень понравилось! Прекрасный чай, вкусные десерты! Чудесное место!"</p>
+              <p class="review-author">Анна С.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Благодарим за вкусные блюда и прекрасный сервис! Кофе просто превосходный."</p>
+              <p class="review-author">AlexHDman</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Хорошее кофе, приятное место, милые бариста, вкусный лимонный тарт."</p>
+              <p class="review-author">Доминик Л.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Вкусно, комфортно и очень вежливый персонал."</p>
+              <p class="review-author">Юлия</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Очень приятное красивое место с вкусными десертами и интересными напитками."</p>
+              <p class="review-author">Anna L.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-text">"Очень уютная кофейня, вежливая бариста, приятная атмосфера."</p>
+              <p class="review-author">Ирина Ж.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="contact">
+      <div class="container-narrow">
+        <h2 class="section-title">Как нас найти</h2>
+        <div class="location-grid">
+          <div class="location-info">
+            <div class="info-item">
+              <h3>Адрес</h3>
+              <p>Советская улица, 40<br />Центральный микрорайон<br />Краснодар</p>
+            </div>
+            <div class="info-item">
+              <h3>Время работы</h3>
+              <p>Ежедневно до 23:00</p>
+            </div>
+            <div class="info-item">
+              <h3>Особенности</h3>
+              <p>Доступная среда<br />Pet-friendly</p>
+            </div>
+          </div>
+          <div class="location-map">
+            <div id="map"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container-narrow">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h4>Pierre Eclair</h4>
+            <p>Премиальная кофейня в Краснодаре</p>
+          </div>
+          <div class="footer-links">
+            <a href="privacy.html">Политика конфиденциальности</a>
+            <a href="agreement.html">Согласие на обработку данных</a>
+            <a href="marketing.html">Рекламные рассылки</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 Pierre Eclair</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script
+      src="https://api-maps.yandex.ru/2.1/?apikey=&lang=ru_RU"
+      type="text/javascript"></script>
+    <script type="text/javascript">
+      ymaps.ready(function () {
+        var myMap = new ymaps.Map("map", {
+          center: [45.017964, 38.966581],
+          zoom: 16,
+          controls: ["zoomControl"],
+        });
+
+        var myPlacemark = new ymaps.Placemark(
+          [45.017964, 38.966581],
+          {
+            balloonContent:
+              "<strong>Pierre Eclair</strong><br>Советская улица, 40",
+          },
+          {
+            preset: "islands#darkOrangeDotIcon",
+          }
+        );
+
+        myMap.geoObjects.add(myPlacemark);
+      });
+    </script>
+  </body>
+</html>
